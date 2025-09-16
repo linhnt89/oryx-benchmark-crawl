@@ -1,0 +1,13 @@
+# Local HTML cache of vendor/child pages
+htmls/
+
+# Generated CSV outputs
+output/
+
+# Python virtual environments
+.venv/
+
+# Python bytecode caches
+__pycache__/
+scripts/__pycache__/
+
